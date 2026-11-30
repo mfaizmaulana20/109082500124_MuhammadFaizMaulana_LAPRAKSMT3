@@ -754,7 +754,7 @@ Program ini mengimplementasikan ADT Binary Search Tree secara modular menggunaka
 
 ##### Output 1
 
-![Screenshot Output Unguided 1](https://github.com/faarrreeeelll/Farel-Juliyandra-Restu-Hermawan_109082530038_Laprak-Semester-3/blob/main/MODUL10/output.png)
+![Screenshot Output Unguided 1](https://github.com/mfaizmaulana20/109082500124_MuhammadFaizMaulana_LAPRAKSMT3/blob/main/Laprak/modul10/output/output1.png)
 
 ## Kesimpulan
 
