@@ -1696,11 +1696,11 @@ Program Unguided Modul 13 mengimplementasikan dua variasi ADT struktur data dina
 
 ##### Output 1
 
-![Screenshot Output Unguided 1](https://github.com/faarrreeeelll/Farel-Juliyandra-Restu-Hermawan_109082530038_Laprak-Semester-3/blob/main/MODUL13/output/outputlatihan2.png)
+![Screenshot Output Unguided 1](https://github.com/mfaizmaulana20/109082500124_MuhammadFaizMaulana_LAPRAKSMT3/blob/main/Laprak/modul13/output/outputlatiihan2.png)
 
 ##### Output 2
 
-![Screenshot Output Unguided 2](https://github.com/faarrreeeelll/Farel-Juliyandra-Restu-Hermawan_109082530038_Laprak-Semester-3/blob/main/MODUL13/output/outputlatihan3.png)
+![Screenshot Output Unguided 2](https://github.com/mfaizmaulana20/109082500124_MuhammadFaizMaulana_LAPRAKSMT3/blob/main/Laprak/modul13/output/outputlatiihan3.png)
 
 ## Kesimpulan
 
